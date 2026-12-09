@@ -31,8 +31,8 @@ in a conducting bag or box.
 
 ## Schematics and Other Design Files
 
-The [kicad design](https://www.kicad.org) files and -- for convenience --
-a [PDF version of the schematics](./dicebug_schematics.pdf) are available
+The [kicad](https://www.kicad.org) design files and -- for convenience --
+a [PDF version of the schematics](dicebug_schematics.pdf) are available
 in this repository.
 
 ## Warning
