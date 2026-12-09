@@ -29,6 +29,12 @@ for several seconds (no touching) and it will come back to life.
 Since the battery is exposed don't store the or operate the device
 in a conducting bag or box.
 
+## Schematics and Other Design Files
+
+The [kicad design](https://www.kicad.org) files and -- for convenience --
+a [PDF version of the schematics](./dicebug_schematics.pdf) are available
+in this repository.
+
 ## Warning
 
 *Keep (any type of) batteries away from small children. Swallowing
